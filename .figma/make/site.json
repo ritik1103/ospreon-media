@@ -1,0 +1,10 @@
+{
+  "description": "Delivers a premium media platform showcasing dynamic content with engaging scroll storytelling and seamless interactions for an enhanced user experience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

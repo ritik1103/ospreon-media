@@ -1,0 +1,10 @@
+export type Page =
+  | 'home'
+  | 'about'
+  | 'services'
+  | 'contact'
+  | 'careers'
+  | 'industries'
+  | 'locations'
+  | 'privacy'
+  | 'terms'
