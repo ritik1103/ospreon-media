@@ -825,7 +825,7 @@ const cases = [
     challenge: 'High inquiry drop-off due to delayed follow-ups and ineffective student nurturing.',
     metric1: { val: '+54%', label: 'Enrollment Rate' },
     metric2: { val: '+76%', label: 'Lead Engagement' },
-    img: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&h=560&fit=crop&auto=format',
+    img: 'https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     color: '#fff',
   },
 ];

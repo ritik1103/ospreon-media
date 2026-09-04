@@ -234,8 +234,8 @@ export default function Contact() {
       </a>
 
       <a href="tel:+919876543210">
-        <span>PHONE</span>
-        <strong>+91 98765 43210</strong>
+        <span>LinkedIN</span>
+        <strong>https://www.linkedin.com/ospreon-media/</strong>
         <b>↗</b>
       </a>
 
@@ -291,8 +291,8 @@ export default function Contact() {
               </h2>
               {[
                 { icon:'✉',label:'EMAIL',val:'hello@ospreonmedia.com' },
-                { icon:'◎',label:'PHONE',val:'+91 98765 43210' },
-                { icon:'◉',label:'HEADQUARTERS',val:'New Delhi, India' },
+                { icon:'◎',label:'LinkedIn',val:'https://www.linkedin.com/ospreon-media/' },
+                { icon:'◉',label:'HEADQUARTERS',val:'Pune, Maharashtra, India' },
               ].map(item=>(
                 <div
                   key={item.label}

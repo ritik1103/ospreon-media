@@ -36,7 +36,7 @@ const cols = [
   {
     title: 'CONTACT',
     links: [
-      ['+91 98765 43210', 'locations'],
+      ['https://www.linkedin.com/ospreon-media/', 'LinkedIn'],
       ['Pune, Maharashtra', 'locations'],
       ['hello@ospreonmedia.com', 'locations'],
     ],
@@ -137,7 +137,7 @@ export default function Footer({ navigate }: FooterProps) {
         <div className="site-footer-bottom">
 
           <div className="site-footer-copy">
-            © 2025 OSPREON MEDIA. All rights reserved.
+            © 2026 OSPREON MEDIA. All rights reserved.
           </div>
 
           <div className="site-footer-legal">
