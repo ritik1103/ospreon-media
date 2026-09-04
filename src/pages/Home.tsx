@@ -660,8 +660,6 @@ function ApproachSection() {
 
         {/* =====================================================
             MOBILE VERSION
-
-            No sticky behaviour on mobile.
         ===================================================== */}
 
         <div
@@ -783,42 +781,54 @@ function ApproachSection() {
 /* ── Case studies ── */
 const cases = [
   {
-    industry:'E-Commerce', challenge:'40% cart abandonment rate with no automated recovery system.',
-    metric1:{ val:'+62%', label:'Recovery Revenue' }, metric2:{ val:'3.1X', label:'Email ROI' },
-    img:'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=560&fit=crop&auto=format',
-    color:'#FF6101',
+    industry: 'E-Commerce',
+    challenge: '40% cart abandonment rate with no automated recovery system.',
+    metric1: { val: '+62%', label: 'Recovery Revenue' },
+    metric2: { val: '3.1X', label: 'Email ROI' },
+    img: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=560&fit=crop&auto=format',
+    color: '#FF6101',
   },
   {
-    industry:'SaaS / Technology', challenge:'High trial-to-paid churn. Weak onboarding trail sequence.',
-    metric1:{ val:'-34%', label:'Churn Reduction' }, metric2:{ val:'+58%', label:'Activation Rate' },
-    img:'https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&h=560&fit=crop&auto=format',
-    color:'#fff',
+    industry: 'SaaS / Technology',
+    challenge: 'High trial-to-paid churn. Weak onboarding trail sequence.',
+    metric1: { val: '-34%', label: 'Churn Reduction' },
+    metric2: { val: '+58%', label: 'Activation Rate' },
+    img: 'https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&h=560&fit=crop&auto=format',
+    color: '#fff',
   },
   {
-    industry:'Financial Services', challenge:'Low open rates & poor list hygiene causing reputation damage.',
-    metric1:{ val:'+89%', label:'Inbox Placement' }, metric2:{ val:'98.1%', label:'Delivery Rate' },
-    img:'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&h=560&fit=crop&auto=format',
-    color:'#FF6101',
+    industry: 'Financial Services',
+    challenge: 'Low open rates & poor list hygiene causing reputation damage.',
+    metric1: { val: '+89%', label: 'Inbox Placement' },
+    metric2: { val: '98.1%', label: 'Delivery Rate' },
+    img: 'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&h=560&fit=crop&auto=format',
+    color: '#FF6101',
   },
   {
-    industry:'E-Commerce', challenge:'40% cart abandonment rate with no automated recovery system.',
-    metric1:{ val:'+62%', label:'Recovery Revenue' }, metric2:{ val:'3.1X', label:'Email ROI' },
-    img:'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=560&fit=crop&auto=format',
-    color:'#FF6101',
+    industry: 'Healthcare',
+    challenge: 'Low patient engagement with manual follow-ups and inconsistent communication.',
+    metric1: { val: '+71%', label: 'Patient Engagement' },
+    metric2: { val: '2.8X', label: 'Appointment ROI' },
+    img: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=560&fit=crop&auto=format',
+    color: '#fff',
   },
   {
-    industry:'SaaS / Technology', challenge:'High trial-to-paid churn. Weak onboarding trail sequence.',
-    metric1:{ val:'-34%', label:'Churn Reduction' }, metric2:{ val:'+58%', label:'Activation Rate' },
-    img:'https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&h=560&fit=crop&auto=format',
-    color:'#fff',
+    industry: 'Real Estate',
+    challenge: 'Large volume of unqualified leads with slow response times and missed opportunities.',
+    metric1: { val: '+46%', label: 'Lead Conversion' },
+    metric2: { val: '-63%', label: 'Response Time' },
+    img: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=560&fit=crop&auto=format',
+    color: '#FF6101',
   },
   {
-    industry:'Financial Services', challenge:'Low open rates & poor list hygiene causing reputation damage.',
-    metric1:{ val:'+89%', label:'Inbox Placement' }, metric2:{ val:'98.1%', label:'Delivery Rate' },
-    img:'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&h=560&fit=crop&auto=format',
-    color:'#FF6101',
+    industry: 'Education',
+    challenge: 'High inquiry drop-off due to delayed follow-ups and ineffective student nurturing.',
+    metric1: { val: '+54%', label: 'Enrollment Rate' },
+    metric2: { val: '+76%', label: 'Lead Engagement' },
+    img: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&h=560&fit=crop&auto=format',
+    color: '#fff',
   },
-]
+];
 
 function CaseStudyCard({ c, i }: { c: typeof cases[0]; i: number }) {
   const [hov, setHov] = useState(false)

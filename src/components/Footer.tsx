@@ -58,13 +58,13 @@ export default function Footer({ navigate }: FooterProps) {
           <div className="site-footer-brand">
 
             <img
-              src="/ospreon-logo.png"
+              src="/images/ospreon-logo.png"
               alt="OSPREON"
               className="site-footer-logo-mark"
             />
 
             <img
-              src="/ospreon-name.png"
+              src="/images/ospreon-name.png"
               alt="OSPREON MEDIA"
               className="site-footer-logo-name"
             />

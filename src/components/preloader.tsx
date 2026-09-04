@@ -95,7 +95,7 @@ export function Preloader({ onComplete }: PreloaderProps) {
           <div className="preloader-logo-halo" />
 
           <img
-            src="/ospreon-logo.png"
+            src="/images/ospreon-logo.png"
             alt="OSPREON"
             className="preloader-logo"
           />
