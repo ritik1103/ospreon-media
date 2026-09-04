@@ -113,7 +113,7 @@ export default function Nav({ navigate, currentPage }: NavProps) {
           }}
         >
           <img
-            src="/images/ospreon-logo.png"
+            src="/ospreon-logo.png"
             alt="OSPREON MEDIA"
             className="nav-logo-mark"
             style={{
@@ -126,7 +126,7 @@ export default function Nav({ navigate, currentPage }: NavProps) {
           />
 
           <img
-            src="/images/ospreon-name.png"
+            src="/ospreon-name.png"
             alt="OSPREON MEDIA"
             className="nav-logo-name"
             style={{
@@ -276,7 +276,7 @@ export default function Nav({ navigate, currentPage }: NavProps) {
     <div className={`mobile-nav-overlay ${mob ? 'mobile-nav-overlay-open' : ''}`}>
       <div className={`mobile-nav-overlay ${ mobClosing ? 'mobile-nav-overlay-closing' : 'mobile-nav-overlay-open' }`}>
         <div style={{ display:'flex',justifyContent:'space-between',alignItems:'center',padding:'24px',borderBottom:'1px solid rgba(255,255,255,0.07)' }}>
-          <img src="/images/ospreon-logo.png" alt="OSPREON MEDIA" style={{ height:36 }}/>
+          <img src="/ospreon-logo.png" alt="OSPREON MEDIA" style={{ height:36 }}/>
           <button onClick={closeMobileMenu} style={{ background:'none',border:'none',cursor:'pointer',color:'rgba(255,255,255,0.6)',fontSize:28,padding:4 }}>×</button>
         </div>
         <div style={{ padding:'32px 28px',flex:1,display:'flex',flexDirection:'column' }}>
