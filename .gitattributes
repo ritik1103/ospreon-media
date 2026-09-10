@@ -148,3 +148,23 @@
 # Keep Ospreon logo assets as normal Git files
 public/images/ospreon-logo.png -filter -diff -merge -text
 public/images/ospreon-name.png -filter -diff -merge -text
+public/images/IMG_6541.PNG -filter -diff -merge -text
+public/images/IMG_6542.PNG -filter -diff -merge -text
+public/images/IMG_6543.PNG -filter -diff -merge -text
+public/images/IMG_6544.PNG -filter -diff -merge -text
+public/images/IMG_6545.PNG -filter -diff -merge -text
+public/images/IMG_6546.PNG -filter -diff -merge -text
+public/images/IMG_6547.PNG -filter -diff -merge -text
+public/images/IMG_6548.PNG -filter -diff -merge -text
+public/images/IMG_6549.PNG -filter -diff -merge -text
+public/images/IMG_6550.PNG -filter -diff -merge -text
+public/images/IMG_6551.PNG -filter -diff -merge -text
+public/images/IMG_6552.PNG -filter -diff -merge -text
+public/images/IMG_6553.PNG -filter -diff -merge -text
+public/images/IMG_6554.PNG -filter -diff -merge -text
+public/images/IMG_6555.PNG -filter -diff -merge -text
+public/images/IMG_6556.PNG -filter -diff -merge -text
+public/images/IMG_6557.PNG -filter -diff -merge -text
+public/images/IMG_6558.PNG -filter -diff -merge -text
+public/images/IMG_6559.PNG -filter -diff -merge -text
+public/images/IMG_6560.PNG -filter -diff -merge -text
