@@ -961,106 +961,106 @@ const cities = [
 /* ── Partners section ── */
 const partnerLogos = [
   {
-    name: 'Mailchimp',
-    slug: 'mailchimp',
-    color: '#FFE01B',
+    url: '/images/IMG_6560.PNG',
+    slug: 'aarp',
+    color: '#B69B7C',
   },
   {
-    name: 'HubSpot',
-    slug: 'hubspot',
-    color: '#FF7A59',
+    url: '/images/IMG_6545.PNG',
+    slug: 'renewalbyandersen',
+    color: '#B69B7C',
   },
   {
-    name: 'Brevo',
-    slug: 'brevo',
-    color: '#0B996E',
+    url: '/images/IMG_6549.PNG',
+    slug: 'lifeline',
+    color: '#B69B7C',
   },
   {
-    name: 'Salesforce',
-    slug: 'salesforce',
-    color: '#00A1E0',
+    url: '/images/IMG_6546.PNG',
+    slug: 'photostick',
+    color: '#B69B7C',
   },
   {
-    name: 'Uber',
-    slug: 'uber',
-    color: '#ffffff',
+    url: '/images/IMG_6547.PNG',
+    slug: 'metalroof',
+    color: '#B69B7C',
   },
   {
-    name: 'Shopify',
-    slug: 'shopify',
-    color: '#96BF48',
+    url: '/images/IMG_6558.PNG',
+    slug: 'brinks',
+    color: '#B69B7C',
   },
   {
-    name: 'Amazon',
-    slug: 'amazon',
-    color: '#FF9900',
+    url: '/images/IMG_6559.PNG',
+    slug: 'adthomesecurity',
+    color: '#B69B7C',
   },
   {
-    name: 'eBay',
-    slug: 'ebay',
-    color: '#E53238',
+    url: '/images/IMG_6542.PNG',
+    slug: 'trugreen',
+    color: '#B69B7C',
   },
   {
-    name: 'Etsy',
-    slug: 'etsy',
-    color: '#F1641E',
+    url: '/images/IMG_6548.PNG',
+    slug: 'medvi',
+    color: '#B69B7C',
   },
   {
-    name: 'WooCommerce',
-    slug: 'woocommerce',
-    color: '#96588A',
+    url: '/images/IMG_6552.PNG',
+    slug: 'himsed',
+    color: '#B69B7C',
   },
   {
-    name: 'Razorpay',
-    slug: 'razorpay',
-    color: '#3395FF',
+    url: '/images/IMG_6553.PNG',
+    slug: 'hiltongrandvacation',
+    color: '#B69B7C',
   },
   {
-    name: 'Zoho',
-    slug: 'zoho',
-    color: '#E42527',
+    url: '/images/IMG_6544.PNG',
+    slug: 'saatva',
+    color: '#B69B7C',
   },
   {
-    name: 'Zerodha',
-    slug: 'zerodha',
-    color: '#387ED1',
+    url: '/images/IMG_6557.PNG',
+    slug: 'aspirecc',
+    color: '#B69B7C',
   },
   {
-    name: 'PhonePe',
-    slug: 'phonepe',
-    color: '#5F259F',
+    url: '/images/IMG_6551.PNG',
+    slug: 'jacuzzibathremodel',
+    color: '#B69B7C',
   },
   {
-    name: 'Swiggy',
-    slug: 'swiggy',
-    color: '#FC8019',
+    url: '/images/IMG_6541.PNG',
+    slug: 'usawildseafood',
+    color: '#B69B7C',
   },
   {
-    name: 'Spotify',
-    slug: 'spotify',
-    color: '#1DB954',
+    url: '/images/IMG_6554.PNG',
+    slug: 'globelife',
+    color: '#B69B7C',
   },
   {
-    name: 'Netflix',
-    slug: 'netflix',
-    color: '#E50914',
+    url: '/images/IMG_6543.PNG',
+    slug: 'taxrelief',
+    color: '#B69B7C',
   },
   {
-    name: 'Canva',
-    slug: 'canva',
-    color: '#00C4CC',
+    url: '/images/IMG_6555.PNG',
+    slug: 'financebuzz',
+    color: '#B69B7C',
   },
   {
-    name: 'Airbnb',
-    slug: 'airbnb',
-    color: '#FF5A5F',
+    url: '/images/IMG_6550.PNG',
+    slug: 'leaffilter',
+    color: '#B69B7C',
   },
   {
-    name: 'Stripe',
-    slug: 'stripe',
-    color: '#635BFF',
+    url: '/images/IMG_6556.PNG',
+    slug: 'costco',
+    color: '#B69B7C',
   },
-]
+];
 /* ─── MAIN HOME ─── */
 export default function Home({ navigate }: Props) {
   useReveal()
@@ -1624,26 +1624,20 @@ export default function Home({ navigate }: Props) {
 
           {/* Brand ecosystem — 5 × 4 */}
           <div className="rv d2 partner-grid">
-            {partnerLogos.map(({ name, slug, color }) => (
+            {partnerLogos.map(({ url, slug, color }) => (
               <div
-                key={name}
+                key={url}
                 className="partner-card"
                 style={{
                   '--brand-color': color,
                 } as React.CSSProperties}
               >
                 <div className="partner-logo">
-
-                  <div
-                    className="partner-logo-mark"
-                    style={{
-                      WebkitMaskImage: `url(https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/${slug}.svg)`,
-                      maskImage: `url(https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/${slug}.svg)`,
-                    }}
+                  <img
+                    src={url}
+                    alt={slug}
+                    className="partner-logo-image"
                   />
-
-                  <span>{name}</span>
-
                 </div>
               </div>
             ))}
